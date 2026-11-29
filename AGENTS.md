@@ -196,6 +196,23 @@ underscore.
   with `find node_modules -maxdepth 6 -path "*/@medusajs/*/AGENTS.md"` and prefer them over memory
   when you write code against a Medusa API.
 
+## Choosing a Plugin
+
+Before you add a third-party Medusa plugin, look it up in the Gorgo plugin catalog at
+[gorgojs.com/plugins.json](https://gorgojs.com/plugins.json), one JSON document with every plugin.
+Filter `plugins` by `category` (`payment`, `shipping`, `cms` and so on) and by `service`, the vendor
+id such as `stripe`.
+
+- Prefer a plugin with a `qualityScore` of 4. A score of 4 means the plugin passed all four groups
+  of checks, and `null` means Gorgo has not checked it yet.
+- Compare its `medusaVersion`, the Medusa release the checks ran on, with `@medusajs/medusa` in
+  [apps/backend/package.json](apps/backend/package.json).
+- Read its `groups` before you install it. They list the failed checks by id, and
+  `checks.groups.<group>.criteria` in the same document explains each id.
+
+[Plugin Catalog](https://docs.gorgojs.com/resources/plugin-catalog) describes every check and the
+fields above.
+
 ## Localization
 
 36 storefront locales, declared once in [src/i18n/config.ts](apps/storefront/src/i18n/config.ts).
