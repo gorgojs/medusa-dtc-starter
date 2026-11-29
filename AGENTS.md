@@ -213,6 +213,10 @@ id such as `stripe`.
 [Plugin Catalog](https://docs.gorgojs.com/resources/plugin-catalog) describes every check and the
 fields above.
 
+Gorgo also serves the catalog as an MCP server at `https://gorgojs.com/mcp`, with the
+`search_plugins`, `get_plugin` and `compare_plugins` tools. Connect it to Claude Code with
+`claude mcp add --transport http gorgo https://gorgojs.com/mcp`.
+
 ## Localization
 
 36 storefront locales, declared once in [src/i18n/config.ts](apps/storefront/src/i18n/config.ts).
