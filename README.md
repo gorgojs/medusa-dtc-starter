@@ -14,7 +14,7 @@
 </p>
 
 <h4 align="center">
-  <a href="https://docs.gorgojs.com/tools/medusa-dtc-starter">Documentation</a> |
+  <a href="https://docs.gorgojs.com/medusa-starters/dtc">Documentation</a> |
   <a href="https://dtc-starter-demo.gorgojs.com">Live demo</a> |
   <a href="https://gorgojs.com">Website</a>
 </h4>
@@ -52,9 +52,9 @@
 Everything the official [Medusa DTC Starter](https://github.com/medusajs/dtc-starter) ships, plus:
 
 - **Conversion-focused checkout** – contacts, address, shipping, and payment open as sheets over one screen, with cart totals and promotion codes alongside. The design borrows from the [Yandex KIT](https://kit.yandex.ru) checkout, and every field can be removed or added.
-- **Address autocomplete** – the address field suggests options as you type and fills in postal code, city, and region. [DaData](https://dadata.ru/?ref=276331) ships built in, any other provider plugs into the same interface, and the buyer can always switch to manual entry. See [Set Up Address Autocomplete](https://docs.gorgojs.com/tools/medusa-dtc-starter/setup-address-autocomplete).
+- **Address autocomplete** – the address field suggests options as you type and fills in postal code, city, and region. [DaData](https://dadata.ru/?ref=276331) ships built in, any other provider plugs into the same interface, and the buyer can always switch to manual entry. See [Set Up Address Autocomplete](https://docs.gorgojs.com/medusa-starters/dtc/setup-address-autocomplete).
 - **Full localization** – [36 storefront languages](apps/storefront/src/i18n/config.ts) with RTL support, [241 seeded countries](apps/backend/src/migration-scripts/data/regions/json) for sales regions, each with its own currency and shipping options, and [emails in all 36 languages](apps/backend/src/emails/i18n/messages).
-- **Automatic country detection** – a first-time visitor lands in the region their country belongs to, resolved from the hosting platform's geo headers or from their IP. See [Set Up Country Detection](https://docs.gorgojs.com/tools/medusa-dtc-starter/setup-country-detection).
+- **Automatic country detection** – a first-time visitor lands in the region their country belongs to, resolved from the hosting platform's geo headers or from their IP. See [Set Up Country Detection](https://docs.gorgojs.com/medusa-starters/dtc/setup-country-detection).
 - **Catalog search** – instant product search on Medusa's product index, matching a query in any of the 36 languages, with highlighted matches and a results page at `/store?q=`. The index runs on the database you already have, and Medusa's Search Module can swap it for a dedicated engine.
 - **Filterable catalog** – option filters, sorting by price in the visitor's currency, a category and subcategory sidebar, and a bottom sheet on mobile, with the selection kept in the URL so it can be shared as a link. The product index filters, sorts, and counts the whole catalog. The design borrows from the catalog of fashion brand [12 STOREEZ](https://12storeez.store).
 - **Password reset** – a single-use link from the sign-in page, and the request answers the same way whether or not the address is registered.
@@ -148,7 +148,7 @@ pnpm dlx create-medusa-app@latest --repo-url https://github.com/gorgojs/medusa-d
 
 6. Start the storefront from `apps/storefront` with `pnpm dev`. It runs on `http://localhost:8000`.
 
-`pnpm dev` from the repository root starts both apps at once. See [Getting Started with Medusa DTC Starter](https://docs.gorgojs.com/tools/medusa-dtc-starter/getting-started) for the full walkthrough, including troubleshooting.
+`pnpm dev` from the repository root starts both apps at once. See [Getting Started with Medusa DTC Starter](https://docs.gorgojs.com/medusa-starters/dtc/getting-started) for the full walkthrough, including troubleshooting.
 
 ## Configuration
 
@@ -166,7 +166,7 @@ The storefront needs at least `NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY`. Both apps do
 
 `pnpm backend:seed` from the repository root, or `pnpm seed` from `apps/backend`, seeds the store from JSON files under [`apps/backend/src/migration-scripts/data/`](apps/backend/src/migration-scripts/data), one file per region, one per locale, plus the demo catalog and shipping options.
 
-The script skips everything when the sales channel from `data/store/json/store.json` already exists, so edits to the data files take effect on a fresh database. Trim the 241 regions down to your real markets and replace the demo catalog before launch. See [Customize Seed Data](https://docs.gorgojs.com/tools/medusa-dtc-starter/customize-seed-data) for the file formats.
+The script skips everything when the sales channel from `data/store/json/store.json` already exists, so edits to the data files take effect on a fresh database. Trim the 241 regions down to your real markets and replace the demo catalog before launch. See [Customize Seed Data](https://docs.gorgojs.com/medusa-starters/dtc/customize-seed-data) for the file formats.
 
 ## Add Integrations
 
@@ -201,7 +201,7 @@ Both apps deploy like any Medusa 2 and Next.js pair. A few starter-specific note
 
 ## Documentation
 
-- [Starter documentation](https://docs.gorgojs.com/tools/medusa-dtc-starter)
+- [Starter documentation](https://docs.gorgojs.com/medusa-starters/dtc)
 - [Medusa documentation](https://docs.medusajs.com)
 
 ## Support and Community
