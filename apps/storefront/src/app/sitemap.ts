@@ -2,6 +2,7 @@ import { MetadataRoute } from "next"
 import { fetchWithoutLocale } from "@lib/config"
 import { getBaseURL } from "@lib/util/env"
 import { locales } from "@i18n/config"
+import { SITE_NOINDEX } from "@lib/util/robots"
 
 const BASE_URL = getBaseURL().replace(/\/$/, "")
 
@@ -11,6 +12,9 @@ function url(locale: string, path: string) {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  // A storefront closed from indexing (NEXT_PUBLIC_NOINDEX=true) lists nothing.
+  if (SITE_NOINDEX) return []
+
   const entries: MetadataRoute.Sitemap = []
 
   const staticRoutes = [
