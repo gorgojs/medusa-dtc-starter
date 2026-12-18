@@ -31,7 +31,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license" />
-  <img src="https://img.shields.io/badge/Medusa-2.23-7c3aed" alt="Medusa 2.23" />
+  <img src="https://img.shields.io/badge/Medusa-2.25-7c3aed" alt="Medusa 2.25" />
   <img src="https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white" alt="Next.js 16" />
   <img src="https://img.shields.io/badge/Node-%3E%3D22.22-339933?logo=nodedotjs&logoColor=white" alt="Node >= 22.22" />
   <img src="https://img.shields.io/badge/pnpm-10-f69220?logo=pnpm&logoColor=white" alt="pnpm 10" />
