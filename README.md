@@ -20,7 +20,7 @@
 </h4>
 
 <p align="center">
-  A production-ready <a href="https://medusajs.com/">Medusa</a> starter for direct-to-consumer commerce: a Medusa backend and a Next.js storefront with a conversion-focused checkout, 36 storefront languages, 241 countries, transactional emails, SEO with an <code>llms.txt</code> endpoint, and integrations you configure straight from the Medusa Admin.
+  A production-ready <a href="https://medusajs.com/">Medusa</a> starter for direct-to-consumer commerce: a Medusa backend and a Next.js storefront with a conversion-focused checkout, 36 storefront languages, 241 countries, transactional emails, SEO with an <code>llms.txt</code> endpoint, integrations you configure straight from the Medusa Admin, and an event log of integrations, Medusa and your own code, kept at Gorgo Logs.
 </p>
 
 <p align="center">
@@ -62,6 +62,7 @@ Everything the official [Medusa DTC Starter](https://github.com/medusajs/dtc-sta
 - **Transactional emails** – [React Email](https://react.email/) templates over SMTP, covering a new account, a password reset, an order and every status it passes through, a captured payment, and more. Every email reaches the buyer in the language they shopped in, and the Admin's "do not notify" checkbox is respected.
 - **On-demand cache revalidation** – a backend subscriber posts a webhook to the storefront on every catalog and translation event, and the storefront revalidates exactly the affected pages.
 - **[Integration Module](https://docs.gorgojs.com/medusa-modules/integration)** – payment, fulfillment, and ERP providers are configured under **Settings → Integrations** in the Admin, with no `medusa-config` edits and no redeploys.
+- **[Event Log Module](https://docs.gorgojs.com/medusa-modules/event-log)** – integrations, Medusa and your own code write their events to one log, and the Admin shows it under **Settings → Event Log** and on each order's page. Events are described in [event catalogs](https://docs.gorgojs.com/medusa-modules/event-log/event-catalog), so the Admin translates them and renders their attributes by type. The log is kept at [Gorgo Logs](https://docs.gorgojs.com/medusa-modules/event-log/providers/gorgo), free on the Start plan, once `GORGO_LICENSE_KEY` holds the key of your project in the [Gorgo dashboard](https://app.gorgojs.com).
 - **SEO and AI optimization** – canonical URLs and hreflang alternates for all 36 locales, a sitemap covering every catalog URL, `robots.txt`, Open Graph and Twitter images, and an [`llms.txt`](https://dtc-starter-demo.gorgojs.com/llms.txt) endpoint for AI crawlers. The demo storefront scores 100 in every PageSpeed Insights category on mobile.
 
 ## Repository Structure

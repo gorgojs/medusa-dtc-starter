@@ -186,6 +186,8 @@ underscore.
   mandatory for a first run.
 - The Integration Module is registered with an empty `providers` array on purpose, so a shop owner
   can add a provider without editing config. Leave the array empty.
+- The Event Log Module is registered with the Gorgo storage, which keeps nothing until
+  `GORGO_LICENSE_KEY` is set, so a first run needs no key and no log database.
 - The catalog's search, filters, sorting and counts run on the product index in
   [src/search/product.ts](apps/backend/src/search/product.ts), served by Medusa's Search Module
   through `POST /store/search`. The index holds IDs and the text in every language, never labels.
@@ -233,6 +235,18 @@ skill and in
 [How to Manage Plugin Settings in Medusa Admin](https://docs.gorgojs.com/medusa-modules/integration/plugin-settings-in-admin).
 Keep in `medusa-config.ts` and `.env` only what no admin changes at runtime, such as
 the database URL.
+
+## Writing to the Event Log
+
+The Event Log Module (`@gorgo/medusa-event-log`) is registered in
+[apps/backend/medusa-config.ts](apps/backend/medusa-config.ts). When code you write calls a
+third-party service, handles a webhook or runs a scheduled exchange, record what happened with
+`getEventLogger`, so a store admin finds it under **Settings → Event Log** instead of in the server
+output. Declare the events with `defineEvents` first, because the Admin reads their labels and
+attribute types from that catalog.
+
+The steps are in
+[Write Events to the Event Log](https://docs.gorgojs.com/medusa-modules/event-log/write-events).
 
 ## Localization
 

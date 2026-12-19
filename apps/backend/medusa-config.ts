@@ -108,6 +108,21 @@ module.exports = defineConfig({
         providers: [],
       },
     },
+    {
+      resolve: "@gorgo/medusa-event-log",
+      options: {
+        // The log is kept at Gorgo Logs, free on the Start plan. The storage
+        // stays off until GORGO_LICENSE_KEY holds the key of a project from
+        // https://app.gorgojs.com. Other storages are listed at
+        // https://docs.gorgojs.com/medusa-modules/event-log/providers
+        providers: [
+          {
+            resolve: "@gorgo/medusa-event-log/providers/event-log-gorgo",
+            id: "gorgo",
+          },
+        ],
+      },
+    },
   ],
   modules: [
     { resolve: "@medusajs/medusa/translation" },

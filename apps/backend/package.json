@@ -31,6 +31,7 @@
     "test:unit": "TEST_TYPE=unit NODE_OPTIONS=--experimental-vm-modules jest --silent --runInBand --forceExit"
   },
   "dependencies": {
+    "@gorgo/medusa-event-log": "latest",
     "@gorgo/medusa-integration": "latest",
     "@medusajs/admin-sdk": "2.25.0",
     "@medusajs/admin-shared": "2.25.0",
