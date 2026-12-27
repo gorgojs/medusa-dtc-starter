@@ -105,8 +105,8 @@ jobs:
           token: ${{ steps.app-token.outputs.token }}
           author: "${{ steps.app-user.outputs.name }} <${{ steps.app-user.outputs.email }}>"
           committer: "${{ steps.app-user.outputs.name }} <${{ steps.app-user.outputs.email }}>"
-          base: main
-          branch: chore/update-medusa
+          base: test/gorgo-app-author
+          branch: test/gorgo-app-author-pr
           delete-branch: true
           commit-message: "chore: update @medusajs/* to v${{ steps.update.outputs.updated-version }}"
           title: "chore: update @medusajs/* to v${{ steps.update.outputs.updated-version }}"
